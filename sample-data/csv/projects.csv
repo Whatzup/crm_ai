@@ -1,0 +1,16 @@
+project_id,project_name,program_name,status,owner_user_id,sponsor_user_id,start_date,target_end_date,actual_end_date,budget_usd,cost_to_date_usd,reporting_currency,primary_vendor_id,risk_status,last_activity_date
+PROJ-001,Apex Care Network CRM Modernization Phase 1,Revenue Transformation,Planning,admin@crm.local,manager@crm.local,2026-03-17,2026-06-30,,250000.00,45000.00,USD,VEN-001,Green,2026-04-06
+PROJ-002,BrightPath Clinics Analytics Rollout Phase 1,Care Delivery Platform,Active,manager@crm.local,viewer@crm.local,2026-03-21,2026-07-05,,280000.00,57500.00,USD,VEN-002,Amber,2026-04-09
+PROJ-003,NexaMed Diagnostics Integration Program Phase 1,Data Quality Program,Active,viewer@crm.local,admin@crm.local,2026-03-25,2026-07-10,,310000.00,70000.00,USD,VEN-003,Green,2026-04-12
+PROJ-004,HarborWell Health CRM Modernization Phase 1,Revenue Transformation,On Hold,admin@crm.local,manager@crm.local,2026-03-29,2026-07-15,,340000.00,82500.00,USD,VEN-004,Red,2026-04-15
+PROJ-005,Apex Care Network Analytics Rollout Phase 1,Care Delivery Platform,Completed,manager@crm.local,viewer@crm.local,2026-04-02,2026-07-20,2026-07-10,370000.00,95000.00,USD,VEN-005,Amber,2026-04-18
+PROJ-006,BrightPath Clinics Integration Program Phase 2,Data Quality Program,Planning,viewer@crm.local,admin@crm.local,2026-04-06,2026-07-25,,400000.00,107500.00,USD,VEN-001,Green,2026-04-21
+PROJ-007,NexaMed Diagnostics CRM Modernization Phase 2,Revenue Transformation,Active,admin@crm.local,manager@crm.local,2026-04-10,2026-07-30,,430000.00,120000.00,USD,VEN-002,Amber,2026-04-24
+PROJ-008,HarborWell Health Analytics Rollout Phase 2,Care Delivery Platform,Active,manager@crm.local,viewer@crm.local,2026-04-14,2026-08-04,,460000.00,132500.00,USD,VEN-003,Green,2026-04-27
+PROJ-009,Apex Care Network Integration Program Phase 2,Data Quality Program,On Hold,viewer@crm.local,admin@crm.local,2026-04-18,2026-08-09,,490000.00,145000.00,USD,VEN-004,Red,2026-04-30
+PROJ-010,BrightPath Clinics CRM Modernization Phase 2,Revenue Transformation,Completed,admin@crm.local,manager@crm.local,2026-04-22,2026-08-14,2026-08-04,520000.00,157500.00,USD,VEN-005,Amber,2026-05-03
+PROJ-011,Apex Care Network CRM Modernization Phase 3,Care Delivery Platform,Planning,manager@crm.local,viewer@crm.local,2026-04-26,2026-08-19,,550000.00,170000.00,USD,VEN-001,Green,2026-05-06
+PROJ-012,BrightPath Clinics Analytics Rollout Phase 3,Data Quality Program,Active,viewer@crm.local,admin@crm.local,2026-04-30,2026-08-24,,580000.00,182500.00,USD,VEN-002,Amber,2026-05-09
+PROJ-013,NexaMed Diagnostics Integration Program Phase 3,Revenue Transformation,Active,admin@crm.local,manager@crm.local,2026-05-04,2026-08-29,,610000.00,195000.00,USD,VEN-003,Green,2026-05-12
+PROJ-014,HarborWell Health CRM Modernization Phase 3,Care Delivery Platform,On Hold,manager@crm.local,viewer@crm.local,2026-05-08,2026-09-03,,640000.00,207500.00,USD,VEN-004,Red,2026-05-15
+PROJ-015,Apex Care Network Analytics Rollout Phase 3,Data Quality Program,Completed,viewer@crm.local,admin@crm.local,2026-05-12,2026-09-08,2026-08-29,670000.00,220000.00,USD,VEN-005,Amber,2026-05-18

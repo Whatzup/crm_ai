@@ -1,0 +1,12 @@
+file_name,notes
+accounts.csv,Account master data
+contacts.csv,Contacts linked to accounts
+vendors.csv,"Vendors used by projects, contracts, assignments, and cost lines"
+teams.csv,Internal delivery and operations teams
+leads.csv,Leads tied back to accounts and contacts where converted
+opportunities.csv,Opportunities tied to accounts and primary contacts
+projects.csv,Projects tied to vendors and opportunity themes
+assignments.csv,"Assignments tied to teams, vendors, and projects"
+contracts.csv,Contracts tied to vendors and projects
+cost_lines.csv,"Cost lines tied to projects, vendors, and contracts"
+tasks.csv,Tasks linked across CRM entities

@@ -1,0 +1,11 @@
+lead_id,lead_name,company_name,email,phone,source,status,score,owner_user_id,account_id,converted_contact_id,created_at,converted_at
+LEAD-001,Aarav Shah Expansion Interest,Apex Care Network,aarav.shah1@example-crm.local,+1-555-2000,Webinar,New,55,admin@crm.local,ACC-001,,2026-02-15,
+LEAD-002,Emma Kapoor Expansion Interest,BrightPath Clinics,emma.kapoor4@example-crm.local,+1-555-2003,Referral,Working,59,manager@crm.local,ACC-002,,2026-02-16,
+LEAD-003,Ethan Scott Expansion Interest,NexaMed Diagnostics,ethan.scott7@example-crm.local,+1-555-2006,Website,Qualified,63,viewer@crm.local,ACC-003,,2026-02-17,
+LEAD-004,Zara Miller Expansion Interest,HarborWell Health,zara.miller10@example-crm.local,+1-555-2009,Partner,Converted,67,admin@crm.local,ACC-004,CON-010,2026-02-18,2026-03-15
+LEAD-005,Mason Young Expansion Interest,Apex Care Network,mason.young13@example-crm.local,+1-555-2012,Event,Nurture,71,manager@crm.local,ACC-001,,2026-02-19,
+LEAD-006,Mia Baker Expansion Interest,BrightPath Clinics,mia.baker16@example-crm.local,+1-555-2015,Webinar,New,75,viewer@crm.local,ACC-002,,2026-02-20,
+LEAD-007,James Wilson Expansion Interest,NexaMed Diagnostics,james.wilson19@example-crm.local,+1-555-2018,Referral,Working,79,admin@crm.local,ACC-003,,2026-02-21,
+LEAD-008,Chloe Hall Expansion Interest,HarborWell Health,chloe.hall22@example-crm.local,+1-555-2021,Website,Converted,83,manager@crm.local,ACC-004,CON-022,2026-02-22,2026-03-19
+LEAD-009,Rohan Nelson Expansion Interest,Apex Care Network,rohan.nelson25@example-crm.local,+1-555-2024,Partner,Converted,87,viewer@crm.local,ACC-001,,2026-02-23,
+LEAD-010,Noah Taylor Expansion Interest,BrightPath Clinics,noah.taylor28@example-crm.local,+1-555-2027,Event,Nurture,91,admin@crm.local,ACC-002,,2026-02-24,

@@ -1,0 +1,11 @@
+task_id,title,linked_entity_type,linked_entity_id,owner_user_id,priority,status,due_date,completed_at,created_at
+TASK-001,Follow up for ACC-001,Account,ACC-001,admin@crm.local,High,Open,2026-05-01,,2026-03-22
+TASK-002,Prepare review for CON-001,Contact,CON-001,manager@crm.local,Medium,In Progress,2026-05-04,,2026-03-23
+TASK-003,Validate budget for LEAD-001,Lead,LEAD-001,viewer@crm.local,Low,Completed,2026-05-07,2026-05-05,2026-03-24
+TASK-004,Schedule workshop for OPP-001,Opportunity,OPP-001,admin@crm.local,High,In Progress,2026-05-10,,2026-03-25
+TASK-005,Send proposal for PROJ-001,Project,PROJ-001,manager@crm.local,Medium,Open,2026-05-13,,2026-03-26
+TASK-006,Follow up for ACC-001,Account,ACC-001,viewer@crm.local,Low,In Progress,2026-05-16,,2026-03-27
+TASK-007,Prepare review for CON-001,Contact,CON-001,admin@crm.local,High,Completed,2026-05-19,2026-05-17,2026-03-28
+TASK-008,Validate budget for LEAD-001,Lead,LEAD-001,manager@crm.local,Medium,In Progress,2026-05-22,,2026-03-29
+TASK-009,Schedule workshop for OPP-001,Opportunity,OPP-001,viewer@crm.local,Low,Open,2026-05-25,,2026-03-30
+TASK-010,Send proposal for PROJ-001,Project,PROJ-001,admin@crm.local,High,In Progress,2026-05-28,,2026-03-31

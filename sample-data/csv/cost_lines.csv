@@ -1,0 +1,11 @@
+cost_line_id,project_id,vendor_id,contract_id,cost_date,cost_type,description,currency,amount,fx_rate_to_usd,amount_usd,invoice_status
+COST-001,PROJ-001,VEN-001,CTR-001,2026-04-11,Services,Services for Apex Care Network CRM Modernization Phase 1,USD,12000.00,1.000000,12000.00,Draft
+COST-002,PROJ-002,VEN-002,CTR-002,2026-04-18,License,License for BrightPath Clinics Analytics Rollout Phase 1,USD,15500.00,1.000000,15500.00,Submitted
+COST-003,PROJ-003,VEN-003,CTR-003,2026-04-25,Travel,Travel for NexaMed Diagnostics Integration Program Phase 1,USD,19000.00,1.000000,19000.00,Approved
+COST-004,PROJ-004,VEN-004,CTR-004,2026-05-02,Support,Support for HarborWell Health CRM Modernization Phase 1,USD,22500.00,1.000000,22500.00,Paid
+COST-005,PROJ-005,VEN-005,CTR-005,2026-05-09,Cloud,Cloud for Apex Care Network Analytics Rollout Phase 1,USD,26000.00,1.000000,26000.00,Draft
+COST-006,PROJ-006,VEN-001,CTR-006,2026-05-16,Services,Services for BrightPath Clinics Integration Program Phase 2,USD,29500.00,1.000000,29500.00,Submitted
+COST-007,PROJ-007,VEN-002,CTR-007,2026-05-23,License,License for NexaMed Diagnostics CRM Modernization Phase 2,USD,33000.00,1.000000,33000.00,Approved
+COST-008,PROJ-008,VEN-003,CTR-008,2026-05-30,Travel,Travel for HarborWell Health Analytics Rollout Phase 2,USD,36500.00,1.000000,36500.00,Paid
+COST-009,PROJ-009,VEN-004,CTR-009,2026-06-06,Support,Support for Apex Care Network Integration Program Phase 2,USD,40000.00,1.000000,40000.00,Draft
+COST-010,PROJ-010,VEN-005,CTR-010,2026-06-13,Cloud,Cloud for BrightPath Clinics CRM Modernization Phase 2,USD,43500.00,1.000000,43500.00,Submitted

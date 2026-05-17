@@ -1,0 +1,3 @@
+team_id,team_name,team_type,lead_user_id,capacity_fte,region,status,created_at
+TEAM-001,CRM Delivery Team,Delivery,admin@crm.local,8.50,Global,Active,2026-01-31
+TEAM-002,Revenue Operations Team,Operations,manager@crm.local,5.00,North America,Active,2026-02-01

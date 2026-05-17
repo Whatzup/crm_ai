@@ -1,0 +1,11 @@
+assignment_id,subject_type,subject_id,team_id,project_id,role_on_project,allocation_pct,start_date,end_date,vendor_id,billable_classification,status
+ASN-001,Team,TEAM-001,TEAM-001,PROJ-001,Implementation Lead,40.00,2026-03-17,2026-06-30,,Non Billable,Active
+ASN-002,Vendor,VEN-002,TEAM-002,PROJ-002,Business Analyst,55.00,2026-03-21,2026-07-05,VEN-002,Billable,Active
+ASN-003,Team,TEAM-001,TEAM-001,PROJ-003,Data Engineer,70.00,2026-03-25,2026-07-10,,Billable,Active
+ASN-004,Vendor,VEN-004,TEAM-002,PROJ-004,QA Lead,85.00,2026-03-29,2026-07-15,VEN-004,Non Billable,Active
+ASN-005,Team,TEAM-001,TEAM-001,PROJ-005,Change Manager,40.00,2026-04-02,2026-07-20,,Billable,Active
+ASN-006,Vendor,VEN-001,TEAM-002,PROJ-006,Implementation Lead,55.00,2026-04-06,2026-07-25,VEN-001,Billable,Active
+ASN-007,Team,TEAM-001,TEAM-001,PROJ-007,Business Analyst,70.00,2026-04-10,2026-07-30,,Non Billable,Active
+ASN-008,Vendor,VEN-003,TEAM-002,PROJ-008,Data Engineer,85.00,2026-04-14,2026-08-04,VEN-003,Billable,Active
+ASN-009,Team,TEAM-001,TEAM-001,PROJ-009,QA Lead,40.00,2026-04-18,2026-08-09,,Billable,Active
+ASN-010,Vendor,VEN-005,TEAM-002,PROJ-010,Change Manager,55.00,2026-04-22,2026-08-14,VEN-005,Non Billable,Active

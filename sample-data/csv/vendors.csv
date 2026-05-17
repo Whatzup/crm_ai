@@ -1,0 +1,6 @@
+vendor_id,legal_name,display_name,vendor_type,status,primary_contact_name,primary_contact_email,default_currency,risk_tier,country,onboarding_status,created_at
+VEN-001,CloudWorks Implementation Partners LLC,CloudWorks,Systems Integrator,Active,CloudWorks Delivery Desk,delivery@cloudworks.example,USD,Low,United States,Approved,2026-01-21
+VEN-002,DataBridge Analytics Ltd,DataBridge,Analytics,Active,DataBridge Delivery Desk,delivery@databridge.example,USD,Medium,United Kingdom,Approved,2026-01-22
+VEN-003,SecureOps Global Pvt Ltd,SecureOps,Security,Active,SecureOps Delivery Desk,delivery@secureops.example,USD,Low,India,Approved,2026-01-23
+VEN-004,PeopleFlow Consulting Inc,PeopleFlow,Consulting,Active,PeopleFlow Delivery Desk,delivery@peopleflow.example,USD,Medium,United States,Approved,2026-01-24
+VEN-005,MedStack Integration GmbH,MedStack,Platform,Active,MedStack Delivery Desk,delivery@medstack.example,USD,High,Germany,Approved,2026-01-25

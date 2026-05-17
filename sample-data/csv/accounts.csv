@@ -1,0 +1,5 @@
+account_id,account_name,industry,segment,owner_user_id,region,country,status,annual_revenue_usd,created_at
+ACC-001,Apex Care Network,Healthcare,Enterprise,admin@crm.local,North America,United States,Active,125000000.00,2026-01-01
+ACC-002,BrightPath Clinics,Healthcare,Mid Market,manager@crm.local,North America,United States,Active,48000000.00,2026-01-05
+ACC-003,NexaMed Diagnostics,Life Sciences,Enterprise,admin@crm.local,Europe,United Kingdom,Active,87000000.00,2026-01-09
+ACC-004,HarborWell Health,Healthcare,Growth,viewer@crm.local,APAC,India,Active,22000000.00,2026-01-13

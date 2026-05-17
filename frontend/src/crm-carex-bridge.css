@@ -1,0 +1,322 @@
+/* CRM Tool — bridges CareX theme to React markup under #root */
+
+#root {
+  min-height: 100vh;
+}
+
+.crm-app-shell {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px 48px;
+}
+
+.crm-login-page {
+  min-height: 100vh;
+}
+
+.crm-login-shell {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  min-height: calc(100vh - 82px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 420px;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 0 4rem;
+}
+
+.crm-login-copy h1 {
+  margin: 0.8rem 0;
+  font-size: 2.5rem;
+}
+
+.crm-login-copy p {
+  max-width: 620px;
+  font-size: 1.05rem;
+}
+
+.crm-login-card {
+  margin: 0;
+}
+
+.crm-login-card h2 {
+  margin-top: 0;
+}
+
+.crm-login-panel {
+  max-width: none;
+  margin-bottom: 1rem;
+}
+
+.crm-demo-users {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.crm-demo-users strong {
+  color: var(--text);
+}
+
+.crm-workspace-intro {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-end;
+  margin: 0.75rem 0 1rem;
+}
+
+.crm-workspace-intro h1 {
+  margin: 0.6rem 0 0.25rem;
+}
+
+.crm-quick-strip {
+  display: flex;
+  gap: 0.55rem;
+  overflow-x: auto;
+  padding: 0.25rem 0 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.crm-quick-strip button {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(15, 23, 42, 0.55);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.crm-quick-strip button.active {
+  border-color: rgba(59, 130, 246, 0.55);
+  background: rgba(59, 130, 246, 0.16);
+}
+
+.crm-quick-strip span {
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 999px;
+  display: inline-grid;
+  place-items: center;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.crm-detail-panel {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  background: rgba(15, 23, 42, 0.58);
+}
+
+.crm-detail-panel h3 {
+  margin: 0.45rem 0 0.2rem;
+}
+
+.crm-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.crm-detail-grid > div {
+  min-width: 0;
+  padding: 0.85rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(2, 6, 23, 0.25);
+}
+
+.crm-detail-grid.compact {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.crm-detail-panel dl {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 0.35rem 0.7rem;
+  margin: 0.7rem 0 0;
+}
+
+.crm-detail-panel dt {
+  color: var(--muted);
+}
+
+.crm-detail-panel dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.crm-detail-panel ul {
+  margin: 0.65rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.crm-detail-panel table {
+  margin-top: 0.65rem;
+}
+
+.crm-app-shell h1,
+.crm-app-shell h2,
+.crm-app-shell h3 {
+  color: var(--text);
+}
+
+.crm-app-shell p,
+.crm-app-shell li,
+.crm-app-shell td,
+.crm-app-shell th {
+  color: var(--text);
+}
+
+.crm-app-shell hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 1.25rem 0;
+}
+
+.crm-app-shell input:not([type="checkbox"]):not([type="radio"]),
+.crm-app-shell select,
+.crm-app-shell textarea {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(15, 23, 42, 0.65);
+  color: var(--text);
+  font: inherit;
+}
+
+.crm-app-shell table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.crm-app-shell th,
+.crm-app-shell td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 10px;
+  vertical-align: top;
+}
+
+.crm-app-shell thead th {
+  background: rgba(15, 23, 42, 0.55);
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.crm-app-shell tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.crm-layout-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .crm-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.crm-sidebar-sticky {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 20;
+}
+
+.crm-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 0.65rem;
+}
+
+.crm-sidebar-nav .role-card {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-align: left;
+  width: 100%;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+.crm-sidebar-nav .role-card.active {
+  font-weight: 700;
+}
+
+/* Override CareX global `button` rule for sidebar nav chips */
+.crm-sidebar-nav button.role-card {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.crm-sidebar-nav button.role-card.active {
+  border-color: rgba(59, 130, 246, 0.55);
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.crm-main-card {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+.crm-screen-header {
+  margin-bottom: 0.9rem;
+  padding: 0.8rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.crm-screen-header h3 {
+  margin: 0;
+}
+
+.crm-screen-sub {
+  margin: 0.2rem 0 0 0;
+  color: var(--muted);
+}
+
+@media (max-width: 860px) {
+  .crm-login-shell {
+    grid-template-columns: 1fr;
+    align-items: start;
+    padding-top: 1.25rem;
+  }
+
+  .crm-login-copy h1 {
+    font-size: 2rem;
+  }
+
+  .crm-workspace-intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .crm-detail-grid,
+  .crm-detail-grid.compact {
+    grid-template-columns: 1fr;
+  }
+
+  .crm-detail-panel dl {
+    grid-template-columns: 1fr;
+  }
+}
